@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<PlatformTarget>x64</PlatformTarget>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyTitle>DS2 SotFS Loot Overlay</AssemblyTitle>
+		<Product>DS2 SotFS Loot Overlay</Product>
+		<Description>Read-only loot tracker, boss counter, and AR calculator overlay for Dark Souls II: SotFS</Description>
+		<Version>1.1.0</Version>
+		<FileVersion>1.1.0.0</FileVersion>
+		<DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="loot_data.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+		<None Update="weapons_ar.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+	</ItemGroup>
+
+</Project>
